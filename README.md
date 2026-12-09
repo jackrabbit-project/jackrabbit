@@ -40,8 +40,7 @@ just ask.
 
 📖 **[ASFA II 2026 — Unofficial Guide](https://ii2026.gazehound.io/)** — Stakes, fees, deadlines,
 awards and travel for the 48th ASFA International Invitational, in plain language on any device.
-An unofficial community guide; the official premium list at asfa.org governs. Entries close
-September 25, 2026.
+An unofficial community guide; the official premium list at asfa.org governs.
 
 ## In progress
 
@@ -58,8 +57,12 @@ until then, [aok9racing.com](https://www.aok9racing.com) remains the program's o
 
 ## Demos & proposals
 
-Design concepts built to show what a modern site could look like. They're kept online as archives —
-nothing on them is live, and no entries or official business run through them.
+Design concepts built to show what a modern site could look like. Nothing on them is live, and no
+entries or official business run through them.
+
+🌾 **[Magyar Agár](https://magyaragar.pages.dev/)** — A redesign proposal for a breed parent club's
+site, still in progress: the breed, its history and standard, breeders and litters, registration,
+events and results, membership and the club's own documents.
 
 🐾 **[Lure Coursing Resources](https://demo.lurecoursing.club/)** — A full redesign proposal for a
 national lure coursing association site: rulebook, judges and club directories, standings, results,
