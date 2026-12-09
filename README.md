@@ -43,6 +43,19 @@ awards and travel for the 48th ASFA International Invitational, in plain languag
 An unofficial community guide; the official premium list at asfa.org governs. Entries close
 September 25, 2026.
 
+## In progress
+
+Sites being built now and previewed ahead of launch.
+
+🐕 **[AOK9 Racing and Lure Coursing — new site (beta)](https://aok9beta.lurecoursing.club)** — A
+redesign of the website for R.A.C.E.'s All Other K9 program: sprint racing, oval racing and lure
+coursing for dogs of every breed. A calendar read live from the program's own sheets, with meet
+details and breed restrictions; records and standings for every dog, with progress toward each
+title; all four rule books online and searchable, with the PDFs alongside; race day forms to print;
+and forms for clubs and owners to request or change a meet date, update a club listing, submit
+meet results and ask for a record correction. Planned to replace the current site in January 2027;
+until then, [aok9racing.com](https://www.aok9racing.com) remains the program's official site.
+
 ## Demos & proposals
 
 Design concepts built to show what a modern site could look like. They're kept online as archives —
@@ -66,7 +79,7 @@ The tools above are built in the open where they can be:
 - [`ii2026guide`](https://github.com/jackrabbit-project/ii2026guide) — the ASFA II 2026 guide site.
 
 All are MIT licensed; see each repository's LICENSE for data and asset carve-outs. The entry-form
-service and the design demos remain private.
+service, the AOK9 site redesign and the design demos remain private.
 
 ## Get involved
 
