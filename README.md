@@ -55,14 +55,14 @@ and forms for clubs and owners to request or change a meet date, update a club l
 meet results and ask for a record correction. Planned to replace the current site in January 2027;
 until then, [aok9racing.com](https://www.aok9racing.com) remains the program's official site.
 
+🌾 **[Magyar Agár](https://magyaragar.pages.dev/)** — A redesign proposal for a breed parent club's
+site, still in progress: the breed, its history and standard, breeders and litters, registration,
+events and results, membership and the club's own documents.
+
 ## Demos & proposals
 
 Design concepts built to show what a modern site could look like. Nothing on them is live, and no
 entries or official business run through them.
-
-🌾 **[Magyar Agár](https://magyaragar.pages.dev/)** — A redesign proposal for a breed parent club's
-site, still in progress: the breed, its history and standard, breeders and litters, registration,
-events and results, membership and the club's own documents.
 
 🐾 **[Lure Coursing Resources](https://demo.lurecoursing.club/)** — A full redesign proposal for a
 national lure coursing association site: rulebook, judges and club directories, standings, results,
